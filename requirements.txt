@@ -1,0 +1,26 @@
+# Core
+pandas==2.2.0
+numpy>=1.26.4
+requests==2.31.0
+feedparser==6.0.11
+python-dotenv==1.0.1
+
+# NLP / Sentiment
+vaderSentiment==3.3.2
+transformers==4.40.0
+torch>=2.6.0
+scipy==1.13.0
+
+# ML
+scikit-learn==1.4.2
+xgboost==2.0.3
+
+# Stock prices
+yfinance==0.2.40
+
+# Dashboard
+streamlit==1.35.0
+plotly==5.22.0
+
+# Utilities
+tqdm==4.66.4
